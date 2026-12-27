@@ -15,6 +15,7 @@ Each package has the same features in [Laravel for PHP](https://github.com/larav
 | [**laravel-jalali**](https://github.com/spirket/laravel-jalali) | Persian (Jalali, Shamsi) dates in models, validation, and queries, with Iran's official holidays | [PHP](https://packagist.org/packages/spirket/laravel-jalali) · [Go](https://pkg.go.dev/github.com/spirket/laravel-jalali) · [Rust](https://crates.io/crates/laravel-jalali) |
 | [**laravel-sluggable-fa**](https://github.com/spirket/laravel-sluggable-fa) | Unique URL slugs from Persian text, in Persian letters or Finglish | [PHP](https://packagist.org/packages/spirket/laravel-sluggable-fa) · [Go](https://pkg.go.dev/github.com/spirket/laravel-sluggable-fa) · [Rust](https://crates.io/crates/laravel-sluggable-fa) |
 | [**laravel-payamak**](https://github.com/spirket/laravel-payamak) | Text messages (SMS) through 16 Iranian providers, with failover, templates, and a fake provider for development | [PHP](https://packagist.org/packages/spirket/laravel-payamak) · [Go](https://pkg.go.dev/github.com/spirket/laravel-payamak) · [Rust](https://crates.io/crates/laravel-payamak) |
+| [**laravel-pardakht**](https://github.com/spirket/laravel-pardakht) | Online payments and buy now, pay later through 13 Iranian gateways, with one set of errors and full logs | [PHP](https://packagist.org/packages/spirket/laravel-pardakht) · [Go](https://pkg.go.dev/github.com/spirket/laravel-pardakht) · [Rust](https://crates.io/crates/laravel-pardakht) |
 
 ## Get involved
 
