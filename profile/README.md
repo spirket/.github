@@ -1,14 +1,18 @@
-<p align="center">
-  <a href="https://spirket.github.io"><img src="https://raw.githubusercontent.com/spirket/.github/main/profile/banner.jpg" alt="Spirket: open-source Laravel packages for PHP, Go, and Rust" width="100%"></a>
-</p>
+# Spirket
 
-<p align="center">
-  <a href="https://spirket.github.io"><b>Website</b></a> &nbsp;·&nbsp; <a href="https://spirket.github.io/packages/"><b>All packages</b></a> &nbsp;·&nbsp; <a href="https://spirket.github.io/laravel-jalali/"><b>Documentation</b></a> &nbsp;·&nbsp; <a href="https://spirket.github.io/fa/"><b>فارسی</b></a>
-</p>
+**Open-source tools for Laravel and JavaScript.** Install a library, try a working example, or explore the source. All packages are available under the MIT license.
 
-The packages have the same features in [Laravel for PHP](https://github.com/laravel/framework), [Laravel Go](https://github.com/laravel/go-framework), and [Laravel Rust](https://github.com/laravel/rust-framework). A new package comes to PHP first. All of them are free to use under the MIT License.
+[Website](https://spirket.github.io/) · [Package catalog](https://spirket.github.io/packages/) · [Documentation](https://spirket.github.io/docs/) · [Playground](https://spirket.github.io/playground/) · [Blog](https://spirket.github.io/blog/) · [فارسی](https://spirket.github.io/fa/)
 
-## Packages
+## [JavaScript](https://spirket.github.io/ecosystems/javascript/)
+
+**[Toast Fly](https://spirket.github.io/toast-fly/)** brings RTL and LTR notifications to React and Vue. Customize the icon and body, follow an asynchronous operation, or ask for confirmation. The TypeScript core works without either framework.
+
+[React](https://spirket.github.io/toast-fly/react/) · [Vue](https://spirket.github.io/toast-fly/vue/) · [Core](https://spirket.github.io/toast-fly/core/) · [Try the playground](https://spirket.github.io/toast-fly/playground/) · [Source](https://github.com/m-negahi/toast-fly)
+
+## [Laravel](https://spirket.github.io/ecosystems/laravel/)
+
+Choose your implementation for PHP, Go or Rust.
 
 | Package | What it does | Get it |
 | --- | --- | --- |
@@ -19,6 +23,8 @@ The packages have the same features in [Laravel for PHP](https://github.com/lara
 | [**laravel-card-to-card**](https://github.com/spirket/laravel-card-to-card) | Card to card payments that confirm themselves from the bank's deposit SMS, with an Android app for the shop's phone and a JSON API for your own pages | [PHP](https://packagist.org/packages/spirket/laravel-card-to-card) · [Go](https://pkg.go.dev/github.com/spirket/laravel-card-to-card) · [Rust](https://crates.io/crates/laravel-card-to-card) |
 
 ## Get involved
+
+[Releases](https://spirket.github.io/releases/) · [Contribution guide](https://spirket.github.io/contributing/) · [About Spirket](https://spirket.github.io/about/)
 
 Found a bug, or missing something? Open an issue in the package's repository, in English or Persian. Ideas and pull requests are welcome too.
 
