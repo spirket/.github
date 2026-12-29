@@ -10,9 +10,13 @@
 
 [npm](https://www.npmjs.com/package/@spirket/toast-fly) · [React](https://spirket.github.io/toast-fly/react/) · [Vue](https://spirket.github.io/toast-fly/vue/) · [Core](https://spirket.github.io/toast-fly/core/) · [Try the playground](https://spirket.github.io/toast-fly/#play) · [Source](https://github.com/m-negahi/toast-fly)
 
+[![Success, error, confirmation and custom icon notifications in Light, Midnight and Peach](https://spirket.github.io/package-media/toast-fly-variants.png)](https://spirket.github.io/toast-fly/#play)
+
 **[Datewheel](https://spirket.github.io/datewheel/)** — Date, time and range pickers for React and Vue with calendar grids, scrolling wheels and time zone conversion.
 
 [npm](https://www.npmjs.com/package/@spirket/datewheel) · [Documentation](https://spirket.github.io/datewheel/#docs) · [Try the playground](https://spirket.github.io/datewheel/#play) · [Source](https://github.com/spirket/datewheel)
+
+[![Light date range calendar and dark date and time wheels](https://spirket.github.io/package-media/datewheel-variants.png)](https://spirket.github.io/datewheel/#play)
 
 ## [Laravel](https://spirket.github.io/ecosystems/laravel/)
 
