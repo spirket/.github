@@ -8,7 +8,11 @@
 
 **[Toast Fly](https://spirket.github.io/toast-fly/)** brings RTL and LTR notifications to React and Vue. Customize the icon and body, follow an asynchronous operation, or ask for confirmation. The TypeScript core works without either framework.
 
-[React](https://spirket.github.io/toast-fly/react/) · [Vue](https://spirket.github.io/toast-fly/vue/) · [Core](https://spirket.github.io/toast-fly/core/) · [Try the playground](https://spirket.github.io/toast-fly/playground/) · [Source](https://github.com/m-negahi/toast-fly)
+[npm](https://www.npmjs.com/package/@spirket/toast-fly) · [React](https://spirket.github.io/toast-fly/react/) · [Vue](https://spirket.github.io/toast-fly/vue/) · [Core](https://spirket.github.io/toast-fly/core/) · [Try the playground](https://spirket.github.io/toast-fly/#play) · [Source](https://github.com/m-negahi/toast-fly)
+
+**[Datewheel](https://spirket.github.io/datewheel/)** — Date, time and range pickers for React and Vue with calendar grids, scrolling wheels and time zone conversion.
+
+[npm](https://www.npmjs.com/package/@spirket/datewheel) · [Documentation](https://spirket.github.io/datewheel/#docs) · [Try the playground](https://spirket.github.io/datewheel/#play) · [Source](https://github.com/spirket/datewheel)
 
 ## [Laravel](https://spirket.github.io/ecosystems/laravel/)
 
