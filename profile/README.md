@@ -22,7 +22,7 @@
 
 [npm](https://www.npmjs.com/package/@spirket/tour) · [Documentation](https://spirket.github.io/tour/docs/) · [Try the playground](https://spirket.github.io/tour/#play) · [Source](https://github.com/spirket/tour)
 
-[![Interactive Tour highlighting the route button on a map](https://raw.githubusercontent.com/spirket/tour/main/site/tour.png)](https://spirket.github.io/tour/#play)
+[![Interactive map tour advancing through Route and Save](https://raw.githubusercontent.com/spirket/tour/main/site/tour.gif)](https://spirket.github.io/tour/#play)
 
 ## [Laravel](https://spirket.github.io/ecosystems/laravel/)
 
