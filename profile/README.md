@@ -18,6 +18,12 @@
 
 [![Light date range calendar and dark date and time wheels](https://spirket.github.io/package-media/datewheel-variants.png)](https://spirket.github.io/datewheel/#play)
 
+**[Tour](https://spirket.github.io/tour/)** guides people through real actions in React, Vue and plain JavaScript. Choose a target click or a Next button for each step.
+
+[npm](https://www.npmjs.com/package/@spirket/tour) · [Documentation](https://spirket.github.io/tour/docs/) · [Try the playground](https://spirket.github.io/tour/#play) · [Source](https://github.com/spirket/tour)
+
+[![Interactive Tour highlighting the route button on a map](https://raw.githubusercontent.com/spirket/tour/main/site/tour.png)](https://spirket.github.io/tour/#play)
+
 ## [Laravel](https://spirket.github.io/ecosystems/laravel/)
 
 Choose your implementation for PHP, Go or Rust.
