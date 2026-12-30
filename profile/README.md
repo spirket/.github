@@ -12,15 +12,15 @@
 
 [![Success, error, confirmation and custom icon notifications in Light, Midnight and Peach](https://spirket.github.io/package-media/toast-fly-variants.png)](https://spirket.github.io/toast-fly/#play)
 
-**[Datewheel](https://spirket.github.io/datewheel/)** — Date, time and range pickers for React and Vue with calendar grids, scrolling wheels and time zone conversion.
+**[Datewheel](https://spirket.github.io/datewheel/)** picks dates, times and ranges in React and Vue, from a calendar grid or scrolling wheels. Show Jalali dates, send Gregorian values, and convert time zones.
 
-[npm](https://www.npmjs.com/package/@spirket/datewheel) · [Documentation](https://spirket.github.io/datewheel/#docs) · [Try the playground](https://spirket.github.io/datewheel/#play) · [Source](https://github.com/spirket/datewheel)
+[npm](https://www.npmjs.com/package/@spirket/datewheel) · [Documentation](https://spirket.github.io/datewheel/#docs) · [مستندات فارسی](https://spirket.github.io/datewheel/fa/) · [Try the playground](https://spirket.github.io/datewheel/#play) · [Source](https://github.com/spirket/datewheel)
 
 [![Light date range calendar and dark date and time wheels](https://spirket.github.io/package-media/datewheel-variants.png)](https://spirket.github.io/datewheel/#play)
 
 **[Tour](https://spirket.github.io/tour/)** guides people through real actions in React, Vue and plain JavaScript. Choose a target click or a Next button for each step.
 
-[npm](https://www.npmjs.com/package/@spirket/tour) · [Documentation](https://spirket.github.io/tour/docs/) · [Try the playground](https://spirket.github.io/tour/#play) · [Source](https://github.com/spirket/tour)
+[npm](https://www.npmjs.com/package/@spirket/tour) · [Documentation](https://spirket.github.io/tour/docs/) · [مستندات فارسی](https://spirket.github.io/tour/fa/docs/) · [Try the playground](https://spirket.github.io/tour/#play) · [Source](https://github.com/spirket/tour)
 
 [![Interactive map tour advancing through Route and Save](https://raw.githubusercontent.com/spirket/tour/main/site/tour.gif)](https://spirket.github.io/tour/#play)
 
