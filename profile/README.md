@@ -24,6 +24,28 @@
 
 [![Interactive map tour advancing through Route and Save](https://raw.githubusercontent.com/spirket/tour/main/site/tour.gif)](https://spirket.github.io/tour/#play)
 
+**[Cardface](https://spirket.github.io/cardface/)** draws the bank card of a card number in React, Vue and plain JavaScript. It finds the network and the bank while the user types, with 17,363 banks in 217 countries, 37 languages and RTL.
+
+[npm](https://www.npmjs.com/package/@spirket/cardface) · [Documentation](https://spirket.github.io/cardface/docs/) · [مستندات فارسی](https://spirket.github.io/cardface/fa/docs/) · [Try it](https://spirket.github.io/cardface/#try) · [Source](https://github.com/spirket/cardface)
+
+[![Nine bank cards from different countries and networks, in several languages](https://spirket.github.io/package-media/cardface.png)](https://spirket.github.io/cardface/#try)
+
+**[Flow](https://spirket.github.io/flow/)** draws flowcharts, decision trees and org charts from your data in React, Vue and plain JavaScript. It places the cards and the lines, and adds zoom, search, a minimap and a step-by-step path.
+
+[npm](https://www.npmjs.com/package/@spirket/flow) · [Documentation](https://spirket.github.io/flow/docs/) · [مستندات فارسی](https://spirket.github.io/flow/fa/docs/) · [Try the playground](https://spirket.github.io/flow/#play) · [Source](https://github.com/spirket/flow)
+
+[![A flowchart with a decision that sends a request for review or ships the change](https://spirket.github.io/package-media/flow.png)](https://spirket.github.io/flow/#play)
+
+### Next.js and Nuxt
+
+| Package | Next.js | Nuxt |
+| --- | --- | --- |
+| Toast Fly | [Guide](https://spirket.github.io/toast-fly/nextjs/) | [Guide](https://spirket.github.io/toast-fly/nuxt/) |
+| Datewheel | [Guide](https://spirket.github.io/datewheel/nextjs/) | [Guide](https://spirket.github.io/datewheel/nuxt/) |
+| Tour | [Guide](https://spirket.github.io/tour/nextjs/) | [Guide](https://spirket.github.io/tour/nuxt/) |
+| Cardface | [Guide](https://spirket.github.io/cardface/docs/#nextjs) | [Guide](https://spirket.github.io/cardface/docs/#nuxt) |
+| Flow | [Guide](https://spirket.github.io/flow/docs/#nextjs) | [Guide](https://spirket.github.io/flow/docs/#nuxt) |
+
 ## [Laravel](https://spirket.github.io/ecosystems/laravel/)
 
 Choose your implementation for PHP, Go or Rust.
