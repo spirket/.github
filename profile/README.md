@@ -8,7 +8,7 @@
 
 **[Toast Fly](https://spirket.github.io/toast-fly/)** brings RTL and LTR notifications to React and Vue. Customize the icon and body, follow an asynchronous operation, or ask for confirmation. The TypeScript core works without either framework.
 
-[npm](https://www.npmjs.com/package/@spirket/toast-fly) · [React](https://spirket.github.io/toast-fly/react/) · [Vue](https://spirket.github.io/toast-fly/vue/) · [Core](https://spirket.github.io/toast-fly/core/) · [Try the playground](https://spirket.github.io/toast-fly/#play) · [Source](https://github.com/m-negahi/toast-fly)
+[npm](https://www.npmjs.com/package/@spirket/toast-fly) · [React](https://spirket.github.io/toast-fly/react/) · [Vue](https://spirket.github.io/toast-fly/vue/) · [Core](https://spirket.github.io/toast-fly/core/) · [Try the playground](https://spirket.github.io/toast-fly/#play) · [مستندات فارسی](https://spirket.github.io/toast-fly/fa/) · [Source](https://github.com/spirket/toast-fly)
 
 [![Success, error, confirmation and custom icon notifications in Light, Midnight and Peach](https://spirket.github.io/package-media/toast-fly-variants.png)](https://spirket.github.io/toast-fly/#play)
 
